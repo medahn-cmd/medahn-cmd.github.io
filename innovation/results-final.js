@@ -1,6 +1,6 @@
 (()=>{'use strict';
 const R=window.RESULTS,{program,groups,projects,headlines,downloads,stages}=R;
-const SITE='https://medahn-cmd.github.io/innovation/',REPO='https://github.com/medahn-cmd/medahn-cmd.github.io',API='https://api.github.com/repos/medahn-cmd/medahn-cmd.github.io/issues',V='v=final1';
+const SITE='https://medahn-cmd.github.io/innovation/',REPO='https://github.com/medahn-cmd/medahn-cmd.github.io',API='https://api.github.com/repos/medahn-cmd/medahn-cmd.github.io/issues',V='v=final2';
 const main=document.querySelector('main');
 const e=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const find=id=>projects.find(p=>p.id===id);
